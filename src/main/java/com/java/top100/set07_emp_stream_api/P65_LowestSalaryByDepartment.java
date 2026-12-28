@@ -70,6 +70,12 @@ public class P65_LowestSalaryByDepartment {
                         emp->emp,
                         (emp1,emp2)->emp1.getSalary() < emp2.getSalary()?emp1:emp2));
         System.out.println(result3);
+        /*
+        Explanation:
+            - toMap() creates a department-to-employee map.
+            - The merge function compares two employees from the same department.
+            - It retains the employee with the lower salary.
+         */
 
     }
 
